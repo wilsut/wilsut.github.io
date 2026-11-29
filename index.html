@@ -1,388 +1,357 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="description" content="" />
-  <meta name="author" content="" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>William Sutanto · Software Engineer</title>
+  <meta name="description" content="William Sutanto is a software engineer with strong problem-solving and analytical skills, working with .NET, JavaScript and Android.">
+  <meta name="author" content="William Sutanto">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0a09" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://wilsut.github.io/">
 
-  <title>William Sutanto</title>
+  <!-- Link previews (LinkedIn, Slack, WhatsApp, X…) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="William Sutanto · Software Engineer">
+  <meta property="og:description" content="Software engineer with strong problem-solving and analytical skills.">
+  <meta property="og:url" content="https://wilsut.github.io/">
+  <meta property="og:image" content="https://wilsut.github.io/img/profile.jpg">
+  <meta name="twitter:card" content="summary">
 
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-  <!-- Custom fonts for this template -->
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 
-  <!-- Custom styles for this template -->
-  <link href="css/resume.min.css" rel="stylesheet" />
+  <!-- Apply a saved light/dark choice before the first paint (avoids a flash). -->
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch (e) {}
+  </script>
+  <script src="js/main.js" defer></script>
 
-  <link rel="stylesheet"
-    href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "William Sutanto",
+    "url": "https://wilsut.github.io/",
+    "image": "https://wilsut.github.io/img/profile.jpg",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "KADOQU.COM" },
+    "sameAs": [
+      "https://www.linkedin.com/in/wilsut",
+      "https://github.com/wilsut",
+      "https://x.com/wilsutx",
+      "https://www.facebook.com/WilliamOnlly",
+      "https://www.instagram.com/wil.sut"
+    ]
+  }
+  </script>
 </head>
 
-<body id="page-top">
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">William Sutanto</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" alt="" />
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
-        </li>
-      </ul>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite. Brand icons: Font Awesome Free 5 (CC BY 4.0) and Simple Icons (CC0). UI icons: Lucide (ISC). -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-linkedin" viewBox="0 -32 448 512"><path d="M100.3 448h-92.9v-299.1h92.9v299.1zM53.8 108.1c-29.7 0-53.8-24.6-53.8-54.3c0-29.7 24.1-53.8 53.8-53.8s53.8 24.1 53.8 53.8c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7v-145.6c0-34.7-0.7-79.2-48.3-79.2c-48.3 0-55.7 37.7-55.7 76.7v148.1h-92.8v-299.1h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3c94 0 111.3 61.9 111.3 142.3v164.3h-0.1z"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6c-3.3 0.3-5.6-1.3-5.6-3.6c0-2 2.3-3.6 5.2-3.6c3-0.3 5.6 1.3 5.6 3.6zM134.8 392.9c0.7-2 3.6-3 6.2-2.3c3 0.9 4.9 3.2 4.3 5.2c-0.6 2-3.6 3-6.2 2c-3-0.6-5-2.9-4.3-4.9zM179 391.2c2.9-0.3 5.6 1 5.9 2.9c0.3 2-1.7 3.9-4.6 4.6c-3 0.7-5.6-0.6-5.9-2.6c-0.3-2.3 1.7-4.2 4.6-4.9zM244.8 8c138.7 0 251.2 105.3 251.2 244c0 110.9-67.8 205.8-167.8 239c-12.7 2.3-17.3-5.6-17.3-12.1c0-8.2 0.3-49.9 0.3-83.6c0-23.5-7.8-38.5-17-46.4c55.9-6.3 114.8-14 114.8-110.5c0-27.4-9.8-41.2-25.8-58.9c2.6-6.5 11.1-33.2-2.6-67.9c-20.9-6.6-69 27-69 27c-20-5.6-41.5-8.5-62.8-8.5s-42.8 2.9-62.8 8.5c0 0-48.1-33.5-69-27c-13.7 34.6-5.2 61.4-2.6 67.9c-16 17.6-23.6 31.4-23.6 58.9c0 96.2 56.4 104.3 112.3 110.5c-7.2 6.6-13.7 17.7-16 33.7c-14.3 6.6-51 17.7-72.9-20.9c-13.7-23.8-38.6-25.8-38.6-25.8c-24.5-0.3-1.6 15.4-1.6 15.4c16.4 7.5 27.8 36.6 27.8 36.6c14.7 44.8 84.7 29.8 84.7 29.8c0 21 0.3 55.2 0.3 61.4c0 6.5-4.5 14.4-17.3 12.1c-99.7-33.4-169.5-128.3-169.5-239.2c0-138.7 106.1-244 244.8-244zM97.2 352.9c1.3-1.3 3.6-0.6 5.2 1c1.7 1.9 2 4.2 0.7 5.2c-1.3 1.3-3.6 0.6-5.2-1c-1.7-1.9-2-4.2-0.7-5.2zM86.4 344.8c0.7-1 2.3-1.3 4.3-0.7c2 1 3 2.6 2.3 3.9c-0.7 1.4-2.7 1.7-4.3 0.7c-2-1-3-2.6-2.3-3.9zM118.8 380.4c1.3-1.6 4.3-1.3 6.5 1c2 1.9 2.6 4.9 1.3 6.2c-1.3 1.6-4.2 1.3-6.5-1c-2.3-1.9-2.9-4.9-1.3-6.2zM107.4 365.7c1.6-1.3 4.2-0.3 5.6 2c1.6 2.3 1.6 4.9 0 6.2c-1.3 1-4 0-5.6-2.3c-1.6-2.3-1.6-4.9 0-5.9z"/></symbol>
+    <symbol id="icon-x" viewBox="-1.5 -1.5 27 27"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 320 512"><path d="M279.1 288h-74.7v224h-100.2v-224h-81.4v-92.7h81.4v-70.6c0-80.3 47.9-124.7 121.1-124.7c35.1 0 71.8 6.3 71.8 6.3v78.9h-40.4c-39.8 0-52.2 24.7-52.2 50.1v60.1h88.9z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 448 512"><path d="M224.1 141c63.6 0 114.9 51.3 114.9 114.9c0 63.6-51.3 114.9-114.9 114.9c-63.6 0-114.9-51.3-114.9-114.9c0-63.6 51.3-114.9 114.9-114.9zM224.1 330.6c41.1 0 74.7-33.5 74.7-74.7c0-41.2-33.5-74.7-74.7-74.7c-41.2 0-74.7 33.5-74.7 74.7c0 41.2 33.6 74.7 74.7 74.7zM370.5 136.3c0 14.9-12 26.8-26.8 26.8c-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8s26.8 12 26.8 26.8zM446.6 163.5c2.1 37 2.1 147.8 0 184.8c-1.8 35.9-10 67.7-36.2 93.9c-26.2 26.3-58 34.5-93.9 36.2c-37 2.1-147.9 2.1-184.9 0c-35.9-1.8-67.6-10-93.9-36.2s-34.5-58-36.2-93.9c-2.1-37-2.1-147.9 0-184.9c1.8-35.9 9.9-67.7 36.2-93.9s58.1-34.4 93.9-36.1c37-2.1 147.9-2.1 184.9 0c35.9 1.8 67.7 10 93.9 36.2c26.3 26.2 34.5 58 36.2 93.9zM398.8 388c11.7-29.4 9-99.5 9-132.1c0-32.6 2.7-102.6-9-132.1c-7.9-19.7-23-34.8-42.6-42.6c-29.4-11.6-99.5-9-132.1-9c-32.6 0-102.6-2.7-132.1 9c-19.7 7.9-34.8 23-42.6 42.6c-11.6 29.4-9 99.5-9 132.1c0 32.6-2.7 102.6 9 132.1c7.9 19.7 23 34.8 42.6 42.6c29.4 11.6 99.5 9 132.1 9c32.6 0 102.6 2.7 132.1-9c19.7-7.9 34.8-23 42.6-42.6z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  </svg>
+
+  <div class="layout">
+    <!-- Left column on desktop: who, contact, section links -->
+    <header class="intro">
+      <img class="avatar" src="img/avatar.jpg" width="176" height="176" alt="Portrait of William Sutanto">
+
+      <h1 class="intro__name">William Sutanto</h1>
+      <p class="intro__role">Software Engineer <span>at KADOQU.COM</span></p>
+
+      <a class="contact" href="mailto:williamonlly@gmail.com">
+        <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
+        williamonlly@gmail.com
+      </a>
+
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#awards">Awards</a></li>
+        </ul>
+      </nav>
+
+      <div class="intro__footer">
+        <ul class="socials" aria-label="Social profiles">
+          <li>
+            <a class="icon-button" href="https://www.linkedin.com/in/wilsut" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="icon-button" href="https://github.com/wilsut" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="icon-button" href="https://x.com/wilsutx" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+              <svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="icon-button" href="https://www.facebook.com/WilliamOnlly" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg class="icon" aria-hidden="true"><use href="#icon-facebook"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="icon-button" href="https://www.instagram.com/wil.sut" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
+            </a>
+          </li>
+        </ul>
+
+        <span class="divider" aria-hidden="true"></span>
+
+        <button class="icon-button theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Right column on desktop: the content -->
+    <div class="content">
+      <main id="main">
+        <section class="section" id="about" aria-labelledby="about-title">
+          <h2 class="section__title" id="about-title">About</h2>
+          <p class="lead">
+            A hardworking computer programmer with strong problem-solving and analytical skills.
+            Easily understand and solve technical problems. Enjoy working as a team member as well
+            as independently.
+          </p>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <h2 class="section__title" id="experience-title">Experience</h2>
+          <ol class="entries">
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">KADOQU.COM</h3>
+                <p class="entry__aside">2019 – Present</p>
+              </div>
+              <p class="entry__meta">Software Engineer</p>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Junior &amp; Senior High School Course Teacher</h3>
+                <p class="entry__aside">2016 – Present</p>
+              </div>
+              <p class="entry__meta">Mathematics, Physics, Chemistry</p>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Gembira Foto</h3>
+              </div>
+              <ul class="tags" aria-label="Tech stack">
+                <li>ASP.NET</li>
+              </ul>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Mandiri TeleMarketing</h3>
+              </div>
+              <ul class="tags" aria-label="Tech stack">
+                <li>ASP.NET</li>
+                <li>AngularJS</li>
+              </ul>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Jadwal Pernikahan GBI Sukawarna Aruna</h3>
+              </div>
+              <ul class="tags" aria-label="Tech stack">
+                <li>ASP.NET</li>
+                <li>WebAPI</li>
+                <li>Android</li>
+              </ul>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Toleran</h3>
+              </div>
+              <ul class="tags" aria-label="Tech stack">
+                <li>ASP.NET Core</li>
+              </ul>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Tridjaja Textile</h3>
+              </div>
+              <ul class="tags" aria-label="Tech stack">
+                <li>.NET Windows Forms</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-title">
+          <h2 class="section__title" id="education-title">Education</h2>
+          <ol class="entries">
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Maranatha Christian University</h3>
+                <p class="entry__aside">2016 – Present</p>
+              </div>
+              <p class="entry__meta">Informatics Engineering – Information Technology</p>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">SMAK BPK Penabur Holis High School</h3>
+                <p class="entry__aside">2013 – 2016</p>
+              </div>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">SMPK BPK Penabur Holis Junior High School</h3>
+                <p class="entry__aside">2010 – 2013</p>
+              </div>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">SDK BPK Penabur Holis Elementary School</h3>
+                <p class="entry__aside">2004 – 2010</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <h2 class="section__title" id="skills-title">Skills</h2>
+          <div class="skills">
+            <div class="skills__group">
+              <h3 class="skills__label">Languages</h3>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Sass</li>
+                <li>Less</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>C</li>
+                <li>C++</li>
+                <li>C#</li>
+                <li>PHP</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Frameworks</h3>
+              <ul class="tags">
+                <li>Angular</li>
+                <li>React</li>
+                <li>Laravel</li>
+                <li>Bootstrap</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Platforms</h3>
+              <ul class="tags">
+                <li>.NET</li>
+                <li>Node.js</li>
+                <li>Android</li>
+                <li>iOS / macOS</li>
+                <li>WordPress</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Databases</h3>
+              <ul class="tags">
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Tools</h3>
+              <ul class="tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>npm</li>
+                <li>Yarn</li>
+                <li>Gulp</li>
+                <li>Grunt</li>
+                <li>Visual Studio</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Workflow</h3>
+              <ul class="tags">
+                <li>Mobile-first, responsive design</li>
+                <li>Cross-browser testing &amp; debugging</li>
+                <li>Cross-functional teams</li>
+                <li>Agile development &amp; Scrum</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="interests" aria-labelledby="interests-title">
+          <h2 class="section__title" id="interests-title">Interests</h2>
+          <div class="prose">
+            <p>
+              Apart from being a web developer, I enjoy most of my time being outdoors. I enjoy
+              cycling, swimming, and running.
+            </p>
+            <p>
+              When forced indoors, I follow a number of sci-fi and fantasy genre movies and
+              television shows, I am an aspiring chef, and I spend a large amount of my free time
+              exploring the latest technology advancements in the front-end web development world.
+            </p>
+          </div>
+        </section>
+
+        <section class="section" id="awards" aria-labelledby="awards-title">
+          <h2 class="section__title" id="awards-title">Awards &amp; Certifications</h2>
+          <ul class="entries">
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Menjadi Android Developer Expert</h3>
+                <p class="entry__aside">Dicoding</p>
+              </div>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Memulai Pemrograman Dengan Kotlin</h3>
+                <p class="entry__aside">Dicoding</p>
+              </div>
+            </li>
+            <li class="entry">
+              <div class="entry__head">
+                <h3 class="entry__title">Belajar Membuat Aplikasi Android untuk Pemula</h3>
+                <p class="entry__aside">Dicoding</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span data-year>2026</span> William Sutanto</p>
+        <a href="#top">Back to top ↑</a>
+      </footer>
     </div>
-  </nav>
-
-  <div class="container-fluid p-0">
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
-      <div class="w-100">
-        <h1 class="mb-0">
-          William
-          <span class="text-primary">Sutanto</span>
-        </h1>
-        <div class="subheading mb-5">
-          <!-- 3542 Berry Street · Cheyenne Wells, CO 80810 · (317) 585-8468 · -->
-          <a href="mailto:williamonlly@gmail.com" target="_blank">williamonlly@gmail.com</a>
-        </div>
-        <p class="lead mb-5">
-          A hardworking computer programmer with strong problem-solving
-          and analytical skills. Easily understand and solve technical
-          problems. Enjoy working as a team member as well as
-          independently.
-        </p>
-        <div class="social-icons">
-          <a href="https://www.linkedin.com/in/wilsut" target="_blank">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://github.com/wilsut" target="_blank">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://twitter.com/wilsutx" target="_blank">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <a href="https://www.facebook.com/WilliamOnlly" target="_blank">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          <a href="https://www.instagram.com/wil.sut" target="_blank">
-            <i class="fab fa-instagram"></i>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience">
-      <div class="w-100">
-        <h2 class="mb-5">Experience</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">
-              KADOQU.COM
-            </h3>
-            <div class="subheading mb-3">Software Engineer</div>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2019 - Present</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">
-              Junior &amp; Senior High School Course Teacher
-            </h3>
-            <div class="subheading mb-3">Mathematics, Physics, Chemistry</div>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2016 - Present</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Gembira Foto</h3>
-            <div class="subheading mb-3">ASP.NET</div>
-          </div>
-          <div class="resume-date text-md-right"></div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Mandiri TeleMarketing</h3>
-            <div class="subheading mb-3">ASP.NET, AngularJS</div>
-          </div>
-          <div class="resume-date text-md-right"></div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Jadwal Pernikahan GBI Sukawarna Aruna</h3>
-            <div class="subheading mb-3">ASP.NET, WebAPI, Android</div>
-          </div>
-          <div class="resume-date text-md-right"></div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Toleran</h3>
-            <div class="subheading mb-3">ASP.NET Core</div>
-          </div>
-          <div class="resume-date text-md-right"></div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Tridjaja Textile</h3>
-            <div class="subheading mb-3">.NET Windows Form</div>
-          </div>
-          <div class="resume-date text-md-right"></div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
-        <h2 class="mb-5">Education</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">SDK BPK Penabur Holis Elementary School</h3>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2004 - 2010</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">SMPK BPK Penabur Holis Junior High School</h3>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2010 - 2013</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">SMAK BPK Penabur Holis High School</h3>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2013 - 2016</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0">Maranatha Christian University</h3>
-            <div class="subheading mb-3">Informatics Engineering - Information Technology</div>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">2016 - Present</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="skills">
-      <div class="w-100">
-        <h2 class="mb-5">Skills</h2>
-
-        <div class="subheading mb-3">Programming Languages &amp; Tools</div>
-        <ul class="list-inline dev-icons">
-          <li class="list-inline-item">
-            <i class="fab fa-html5"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-css3-alt"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-js-square"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-angular"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-react"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-node-js"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-sass"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-less"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-wordpress"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-gulp"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-grunt"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-npm"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-yarn"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-android"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-apple"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-java"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-python"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-bootstrap-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-c-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-cplusplus-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-csharp-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-dot-net-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-git-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-github-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-laravel-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-mysql-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-php-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-postgresql-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-visualstudio-plain"></i>
-          </li>
-        </ul>
-
-        <div class="subheading mb-3">Workflow</div>
-        <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Mobile-First, Responsive Design
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Cross Browser Testing &amp; Debugging
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Cross Functional Teams
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Agile Development &amp; Scrum
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="interests">
-      <div class="w-100">
-        <h2 class="mb-5">Interests</h2>
-        <p>
-          Apart from being a web developer, I enjoy most of my time being
-          outdoors. I enjoy cycling, swimming, and running.
-        </p>
-        <p class="mb-0">
-          When forced indoors, I follow a number of sci-fi and fantasy genre
-          movies and television shows, I am an aspiring chef, and I spend a
-          large amount of my free time exploring the latest technology
-          advancements in the front-end web development world.
-        </p>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="awards">
-      <div class="w-100">
-        <h2 class="mb-5">Awards &amp; Certifications</h2>
-        <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Belajar Membuat Aplikasi Android untuk Pemula - Dicoding
-          </li>
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Memulai Pemrograman Dengan Kotlin - Dicoding
-          </li>
-          <li>
-            <i class="fa-li fa fa-trophy text-warning"></i>
-            Menjadi Android Developer Expert - Dicoding
-          </li>
-        </ul>
-      </div>
-    </section>
   </div>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/resume.min.js"></script>
 </body>
-
 </html>
