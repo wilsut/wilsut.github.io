@@ -194,11 +194,6 @@ button {
   letter-spacing: -0.01em;
 }
 
-.intro__role span {
-  color: var(--text-muted);
-  font-weight: 500;
-}
-
 .contact {
   display: inline-flex;
   align-items: center;
@@ -344,11 +339,15 @@ button {
   margin-top: 1rem;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 /* ---------- Entries (experience, education, awards) ---------- */
 
 .entries {
   display: grid;
-  gap: 1.75rem;
+  gap: 2.5rem;
 }
 
 /* On small screens the date sits above the title; on wider ones it moves to the right. */
@@ -380,8 +379,31 @@ button {
   font-size: 0.9375rem;
 }
 
-.entry .tags {
-  margin-top: 0.5rem;
+/* Highlights under a role */
+.entry__points {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.875rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.entry__points li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.entry__points li::before {
+  content: "";
+  position: absolute;
+  top: 0.62em;
+  left: 0.25rem;
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--text-subtle);
+  opacity: 0.55;
 }
 
 @media (min-width: 40rem) {
@@ -431,6 +453,10 @@ button {
 }
 
 @media (min-width: 40rem) {
+  .skills {
+    gap: 1rem;
+  }
+
   .skills__group {
     grid-template-columns: 7rem minmax(0, 1fr);
     align-items: baseline;

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>William Sutanto · Software Engineer</title>
-  <meta name="description" content="William Sutanto is a software engineer with strong problem-solving and analytical skills, working with .NET, JavaScript and Android.">
+  <title>William Sutanto · Backend Engineer</title>
+  <meta name="description" content="William Sutanto is a backend engineer with 4+ years of experience building scalable e-commerce platforms using Go, GraphQL, Elasticsearch and PostgreSQL.">
   <meta name="author" content="William Sutanto">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
@@ -13,8 +13,8 @@
 
   <!-- Link previews (LinkedIn, Slack, WhatsApp, X…) -->
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="William Sutanto · Software Engineer">
-  <meta property="og:description" content="Software engineer with strong problem-solving and analytical skills.">
+  <meta property="og:title" content="William Sutanto · Backend Engineer">
+  <meta property="og:description" content="Backend Engineer with 4+ years of experience building scalable e-commerce platforms using Go, GraphQL, Elasticsearch, and PostgreSQL.">
   <meta property="og:url" content="https://wilsut.github.io/">
   <meta property="og:image" content="https://wilsut.github.io/img/profile.jpg">
   <meta name="twitter:card" content="summary">
@@ -42,8 +42,9 @@
     "name": "William Sutanto",
     "url": "https://wilsut.github.io/",
     "image": "https://wilsut.github.io/img/profile.jpg",
-    "jobTitle": "Software Engineer",
-    "worksFor": { "@type": "Organization", "name": "KADOQU.COM" },
+    "jobTitle": "Backend Engineer",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Maranatha Christian University" },
+    "knowsAbout": ["Go", "GraphQL", "Elasticsearch", "PostgreSQL"],
     "sameAs": [
       "https://www.linkedin.com/in/wilsut",
       "https://github.com/wilsut",
@@ -76,21 +77,19 @@
       <img class="avatar" src="img/avatar.jpg" width="176" height="176" alt="Portrait of William Sutanto">
 
       <h1 class="intro__name">William Sutanto</h1>
-      <p class="intro__role">Software Engineer <span>at KADOQU.COM</span></p>
+      <p class="intro__role">Backend Engineer</p>
 
-      <a class="contact" href="mailto:williamonlly@gmail.com">
+      <a class="contact" href="mailto:williamsutanto98@gmail.com">
         <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
-        williamonlly@gmail.com
+        williamsutanto98@gmail.com
       </a>
 
       <nav class="nav" aria-label="Sections">
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#education">Education</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#interests">Interests</a></li>
-          <li><a href="#awards">Awards</a></li>
+          <li><a href="#education">Education</a></li>
         </ul>
       </nav>
 
@@ -137,11 +136,19 @@
       <main id="main">
         <section class="section" id="about" aria-labelledby="about-title">
           <h2 class="section__title" id="about-title">About</h2>
-          <p class="lead">
-            A hardworking computer programmer with strong problem-solving and analytical skills.
-            Easily understand and solve technical problems. Enjoy working as a team member as well
-            as independently.
-          </p>
+          <div class="prose">
+            <p class="lead">
+              Backend Engineer with 4+ years of experience building scalable
+              <span class="nowrap">e-commerce</span> platforms using Go, GraphQL, Elasticsearch,
+              and PostgreSQL.
+            </p>
+            <p>
+              Skilled in designing high-performance APIs, distributed systems, and search
+              infrastructure that improve application performance and reliability. Passionate about
+              building maintainable backend services and optimizing production systems.
+            </p>
+            <p>Outside of work, I enjoy being outdoors: cycling, swimming, and running.</p>
+          </div>
         </section>
 
         <section class="section" id="experience" aria-labelledby="experience-title">
@@ -149,91 +156,27 @@
           <ol class="entries">
             <li class="entry">
               <div class="entry__head">
-                <h3 class="entry__title">KADOQU.COM</h3>
-                <p class="entry__aside">2019 – Present</p>
+                <h3 class="entry__title">Backend Engineer</h3>
+                <p class="entry__aside">Jun 2022 – Jul 2026</p>
               </div>
-              <p class="entry__meta">Software Engineer</p>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Junior &amp; Senior High School Course Teacher</h3>
-                <p class="entry__aside">2016 – Present</p>
-              </div>
-              <p class="entry__meta">Mathematics, Physics, Chemistry</p>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Gembira Foto</h3>
-              </div>
-              <ul class="tags" aria-label="Tech stack">
-                <li>ASP.NET</li>
+              <p class="entry__meta">Catalyst Tech (voila.id)</p>
+              <ul class="entry__points">
+                <li>Designed and implemented an Elasticsearch-powered product search engine to improve search performance and product discoverability.</li>
+                <li>Built and maintained a GraphQL Supergraph Router in Go, providing a unified API across multiple backend services.</li>
+                <li>Developed backend services for Product Listing Pages (PLP), Product Detail Pages (PDP), and Home Page.</li>
+                <li>Built cart-to-checkout integration to ensure accurate pricing, inventory validation, and order consistency.</li>
               </ul>
             </li>
             <li class="entry">
               <div class="entry__head">
-                <h3 class="entry__title">Mandiri TeleMarketing</h3>
+                <h3 class="entry__title">Software Engineer</h3>
+                <p class="entry__aside">Aug 2019 – Apr 2020</p>
               </div>
-              <ul class="tags" aria-label="Tech stack">
-                <li>ASP.NET</li>
-                <li>AngularJS</li>
+              <p class="entry__meta">Kadoqu</p>
+              <ul class="entry__points">
+                <li>Developed a full-stack marketplace for gift products.</li>
+                <li>Built admin and customer-facing systems using Node.js, React.js, and GraphQL.</li>
               </ul>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Jadwal Pernikahan GBI Sukawarna Aruna</h3>
-              </div>
-              <ul class="tags" aria-label="Tech stack">
-                <li>ASP.NET</li>
-                <li>WebAPI</li>
-                <li>Android</li>
-              </ul>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Toleran</h3>
-              </div>
-              <ul class="tags" aria-label="Tech stack">
-                <li>ASP.NET Core</li>
-              </ul>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Tridjaja Textile</h3>
-              </div>
-              <ul class="tags" aria-label="Tech stack">
-                <li>.NET Windows Forms</li>
-              </ul>
-            </li>
-          </ol>
-        </section>
-
-        <section class="section" id="education" aria-labelledby="education-title">
-          <h2 class="section__title" id="education-title">Education</h2>
-          <ol class="entries">
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Maranatha Christian University</h3>
-                <p class="entry__aside">2016 – Present</p>
-              </div>
-              <p class="entry__meta">Informatics Engineering – Information Technology</p>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">SMAK BPK Penabur Holis High School</h3>
-                <p class="entry__aside">2013 – 2016</p>
-              </div>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">SMPK BPK Penabur Holis Junior High School</h3>
-                <p class="entry__aside">2010 – 2013</p>
-              </div>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">SDK BPK Penabur Holis Elementary School</h3>
-                <p class="entry__aside">2004 – 2010</p>
-              </div>
             </li>
           </ol>
         </section>
@@ -244,106 +187,72 @@
             <div class="skills__group">
               <h3 class="skills__label">Languages</h3>
               <ul class="tags">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>Sass</li>
-                <li>Less</li>
-                <li>JavaScript</li>
-                <li>Java</li>
+                <li>Go</li>
                 <li>Python</li>
-                <li>C</li>
-                <li>C++</li>
-                <li>C#</li>
-                <li>PHP</li>
+                <li>JavaScript</li>
               </ul>
             </div>
             <div class="skills__group">
-              <h3 class="skills__label">Frameworks</h3>
+              <h3 class="skills__label">Backend</h3>
               <ul class="tags">
-                <li>Angular</li>
-                <li>React</li>
-                <li>Laravel</li>
-                <li>Bootstrap</li>
-              </ul>
-            </div>
-            <div class="skills__group">
-              <h3 class="skills__label">Platforms</h3>
-              <ul class="tags">
-                <li>.NET</li>
-                <li>Node.js</li>
-                <li>Android</li>
-                <li>iOS / macOS</li>
-                <li>WordPress</li>
+                <li>REST</li>
+                <li>GraphQL</li>
+                <li>gRPC</li>
               </ul>
             </div>
             <div class="skills__group">
               <h3 class="skills__label">Databases</h3>
               <ul class="tags">
-                <li>MySQL</li>
                 <li>PostgreSQL</li>
+                <li>MongoDB</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Search</h3>
+              <ul class="tags">
+                <li>Elasticsearch</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Caching</h3>
+              <ul class="tags">
+                <li>Redis</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Messaging</h3>
+              <ul class="tags">
+                <li>RabbitMQ</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3 class="skills__label">Monitoring</h3>
+              <ul class="tags">
+                <li>Grafana</li>
+                <li>Kibana</li>
               </ul>
             </div>
             <div class="skills__group">
               <h3 class="skills__label">Tools</h3>
               <ul class="tags">
                 <li>Git</li>
-                <li>GitHub</li>
-                <li>npm</li>
-                <li>Yarn</li>
-                <li>Gulp</li>
-                <li>Grunt</li>
-                <li>Visual Studio</li>
-              </ul>
-            </div>
-            <div class="skills__group">
-              <h3 class="skills__label">Workflow</h3>
-              <ul class="tags">
-                <li>Mobile-first, responsive design</li>
-                <li>Cross-browser testing &amp; debugging</li>
-                <li>Cross-functional teams</li>
-                <li>Agile development &amp; Scrum</li>
+                <li>Docker</li>
               </ul>
             </div>
           </div>
         </section>
 
-        <section class="section" id="interests" aria-labelledby="interests-title">
-          <h2 class="section__title" id="interests-title">Interests</h2>
-          <div class="prose">
-            <p>
-              Apart from being a web developer, I enjoy most of my time being outdoors. I enjoy
-              cycling, swimming, and running.
-            </p>
-            <p>
-              When forced indoors, I follow a number of sci-fi and fantasy genre movies and
-              television shows, I am an aspiring chef, and I spend a large amount of my free time
-              exploring the latest technology advancements in the front-end web development world.
-            </p>
-          </div>
-        </section>
-
-        <section class="section" id="awards" aria-labelledby="awards-title">
-          <h2 class="section__title" id="awards-title">Awards &amp; Certifications</h2>
-          <ul class="entries">
+        <section class="section" id="education" aria-labelledby="education-title">
+          <h2 class="section__title" id="education-title">Education</h2>
+          <ol class="entries">
             <li class="entry">
               <div class="entry__head">
-                <h3 class="entry__title">Menjadi Android Developer Expert</h3>
-                <p class="entry__aside">Dicoding</p>
+                <h3 class="entry__title">Maranatha Christian University</h3>
+                <p class="entry__aside">2016 – 2020</p>
               </div>
+              <p class="entry__meta">B.Sc. Information Technology</p>
             </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Memulai Pemrograman Dengan Kotlin</h3>
-                <p class="entry__aside">Dicoding</p>
-              </div>
-            </li>
-            <li class="entry">
-              <div class="entry__head">
-                <h3 class="entry__title">Belajar Membuat Aplikasi Android untuk Pemula</h3>
-                <p class="entry__aside">Dicoding</p>
-              </div>
-            </li>
-          </ul>
+          </ol>
         </section>
       </main>
 
