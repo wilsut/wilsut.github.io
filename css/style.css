@@ -203,6 +203,13 @@ button {
 
 .nav {
   flex: 1;
+  min-width: 0; /* on very small phones the menu scrolls sideways instead of widening the page */
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav::-webkit-scrollbar {
+  display: none;
 }
 
 .nav ul {
@@ -217,18 +224,18 @@ button {
   align-items: center;
   height: var(--bar-height);
   color: var(--text-subtle);
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   white-space: nowrap;
   transition: color 0.2s;
 }
 
-/* Current section: an accent underline sitting on the bar's bottom edge. */
+/* Current section: an accent underline along the bar's bottom edge. */
 .nav a::after {
   content: "";
   position: absolute;
   right: 0;
-  bottom: -1px;
+  bottom: 0;
   left: 0;
   height: 2px;
   border-radius: 2px;
@@ -257,10 +264,19 @@ button {
 
   .nav {
     flex: none;
+    overflow: visible;
   }
 
   .nav ul {
     gap: 1.75rem;
+  }
+
+  .nav a {
+    font-size: 0.875rem;
+  }
+
+  .nav a::after {
+    bottom: -1px; /* sits on top of the bar's border line */
   }
 }
 
@@ -498,6 +514,10 @@ button {
   border-radius: 50%;
   background: var(--text-subtle);
   opacity: 0.55;
+}
+
+.entry .tags {
+  margin-top: 0.875rem;
 }
 
 @media (min-width: 40rem) {

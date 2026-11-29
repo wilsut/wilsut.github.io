@@ -53,10 +53,27 @@
   let unlockTimer = 0;
   let frame = 0;
 
+  // On very small phones the menu scrolls sideways; keep the current link in view.
+  const revealInNav = (link) => {
+    const nav = link.closest('.nav');
+    if (!nav || nav.scrollWidth <= nav.clientWidth) return;
+    const navBox = nav.getBoundingClientRect();
+    const box = link.getBoundingClientRect();
+    if (box.left < navBox.left) nav.scrollBy({ left: box.left - navBox.left - 8, behavior: 'smooth' });
+    else if (box.right > navBox.right) nav.scrollBy({ left: box.right - navBox.right + 8, behavior: 'smooth' });
+  };
+
+  let currentId = null;
   const setCurrent = (id) => {
+    if (id === currentId) return;
+    currentId = id;
     links.forEach((link) => {
-      if (link.hash === `#${id}`) link.setAttribute('aria-current', 'true');
-      else link.removeAttribute('aria-current');
+      if (link.hash === `#${id}`) {
+        link.setAttribute('aria-current', 'true');
+        revealInNav(link);
+      } else {
+        link.removeAttribute('aria-current');
+      }
     });
   };
 
