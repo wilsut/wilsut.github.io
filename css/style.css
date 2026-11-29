@@ -21,7 +21,8 @@
     "Helvetica Neue", Arial, sans-serif;
 
   --gutter: 1.5rem;
-  --max-width: 72rem;
+  --page-width: 46rem; /* includes the gutters */
+  --bar-height: 3.5rem;
 }
 
 /* Dark theme: follows the system setting unless the visitor picked light. */
@@ -66,6 +67,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--bar-height) + 1.5rem); /* keep headings clear of the top bar */
 }
 
 body {
@@ -124,7 +126,7 @@ button {
   position: absolute;
   top: 1rem;
   left: 1rem;
-  z-index: 10;
+  z-index: 20;
   padding: 0.5rem 0.875rem;
   border-radius: 8px;
   background: var(--text);
@@ -152,19 +154,120 @@ button {
   fill: currentColor;
 }
 
-/* ---------- Layout ---------- */
-
-/* Single column (phones/tablets) is capped for comfortable line length. */
-.layout {
-  max-width: 46rem;
+/* One centered column, capped for comfortable line length. */
+.page {
+  max-width: var(--page-width);
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
 
-/* ---------- Intro (left column on desktop) ---------- */
+/* ---------- Top bar ---------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+/* Frosted glass where supported; solid background otherwise. */
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .topbar {
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    backdrop-filter: saturate(180%) blur(14px);
+  }
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: var(--page-width);
+  height: var(--bar-height);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Phones: the bar holds just the four links, spread across the width. */
+.topbar__name {
+  display: none;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.nav {
+  flex: 1;
+}
+
+.nav ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.nav a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--bar-height);
+  color: var(--text-subtle);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+/* Current section: an accent underline sitting on the bar's bottom edge. */
+.nav a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+
+.nav a:hover,
+.nav a[aria-current="true"] {
+  color: var(--text);
+}
+
+.nav a[aria-current="true"]::after {
+  transform: scaleX(1);
+}
+
+.nav a:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (min-width: 40rem) {
+  .topbar__name {
+    display: block;
+  }
+
+  .nav {
+    flex: none;
+  }
+
+  .nav ul {
+    gap: 1.75rem;
+  }
+}
+
+/* ---------- Intro ---------- */
 
 .intro {
-  padding-block: 4.5rem 4rem;
+  padding-block: 3.5rem 4rem;
 }
 
 .avatar {
@@ -226,12 +329,7 @@ button {
   color: var(--accent);
 }
 
-/* Section links: shown on desktop only, where the intro stays on screen. */
-.nav {
-  display: none;
-}
-
-.intro__footer {
+.intro__links {
   display: flex;
   align-items: center;
   margin-top: 1.25rem;
@@ -293,10 +391,6 @@ button {
 
 /* ---------- Sections ---------- */
 
-.section {
-  scroll-margin-top: 2rem;
-}
-
 .section + .section {
   margin-top: 4.5rem;
 }
@@ -343,7 +437,7 @@ button {
   white-space: nowrap;
 }
 
-/* ---------- Entries (experience, education, awards) ---------- */
+/* ---------- Entries (experience, education) ---------- */
 
 .entries {
   display: grid;
@@ -486,171 +580,81 @@ button {
   color: var(--text);
 }
 
-/* ---------- Desktop: sticky intro on the left, content on the right ---------- */
+/* ---------- Desktop: a wider page with a label column and a content column ---------- */
 
 @media (min-width: 64rem) {
-  .layout {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    column-gap: 4rem;
-    max-width: var(--max-width);
-    padding-inline: 3rem;
+  :root {
+    --gutter: 3rem;
+    --page-width: 68rem;
   }
 
+  .intro,
+  .section {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    column-gap: 3rem;
+  }
+
+  /* Header block: photo on the left, name and contact on the right. */
   .intro {
-    position: sticky;
-    top: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    height: 100vh;
-    height: 100dvh;
-    padding-block: 6rem;
+    padding-block: 5.5rem 4rem;
   }
 
   .avatar {
-    width: 5rem;
-    height: 5rem;
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    width: 5.5rem; /* 2× the 176px image, so it stays sharp on high-DPI screens */
+    height: 5.5rem;
   }
 
-  .nav {
-    display: block;
-    margin-top: 3.5rem;
+  .intro > :not(.avatar) {
+    grid-column: 2;
   }
 
-  .nav ul {
-    border-left: 1px solid var(--border);
+  .intro__name {
+    margin-top: 0;
+    font-size: 3.5rem;
   }
 
-  .nav a {
-    position: relative;
-    display: block;
-    padding: 0.4375rem 0 0.4375rem 1.25rem;
-    color: var(--text-subtle);
-    font-size: 0.875rem;
-    font-weight: 600;
-    line-height: 1.4;
-    transition: color 0.2s;
+  .contact {
+    justify-self: start;
   }
 
-  .nav a::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: -1px;
-    width: 2px;
-    border-radius: 2px;
-    background: var(--accent);
-    transform: scaleY(0);
-    transition: transform 0.25s ease;
-  }
-
-  .nav a:hover,
-  .nav a[aria-current="true"] {
-    color: var(--text);
-  }
-
-  .nav a[aria-current="true"]::before {
-    transform: scaleY(1);
-  }
-
-  .intro__footer {
-    margin-top: auto;
-    padding-top: 2rem;
-  }
-
-  .content {
-    padding-block: 6rem;
-  }
-
+  /* Sections: label on the left, content on the right, a hairline between sections. */
   .section {
-    scroll-margin-top: 6rem;
+    align-items: baseline;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
   }
 
   .section + .section {
-    margin-top: 6rem;
+    margin-top: 3.5rem;
+  }
+
+  .section__title {
+    margin-bottom: 0;
+  }
+
+  .section__title::after {
+    display: none;
+  }
+
+  .section > :not(.section__title) {
+    grid-column: 2;
+  }
+
+  /* Skills in two columns */
+  .skills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+
+  .skills__group {
+    grid-template-columns: 5.75rem minmax(0, 1fr);
   }
 
   .footer {
-    margin-top: 6rem;
-    padding-bottom: 0;
-  }
-}
-
-/* Short laptop screens: tighten the intro so it still fits without scrolling. */
-@media (min-width: 64rem) and (max-height: 50rem) {
-  .intro {
-    padding-block: 3.5rem;
-  }
-
-  .intro__name {
-    margin-top: 1.25rem;
-  }
-
-  .contact {
-    margin-top: 1.25rem;
-  }
-
-  .nav {
-    margin-top: 2rem;
-  }
-
-  .content {
-    padding-top: 3.5rem;
-  }
-
-  .section {
-    scroll-margin-top: 3.5rem;
-  }
-}
-
-/* Very short screens (e.g. 1366×768 laptops): tighter still. */
-@media (min-width: 64rem) and (max-height: 42.5rem) {
-  .intro {
-    padding-block: 2.5rem;
-  }
-
-  .avatar {
-    width: 4rem;
-    height: 4rem;
-  }
-
-  .intro__name {
-    margin-top: 1rem;
-  }
-
-  .contact {
-    margin-top: 1rem;
-  }
-
-  .nav {
-    margin-top: 1.5rem;
-  }
-
-  .nav a {
-    padding-block: 0.3125rem;
-  }
-
-  .intro__footer {
-    padding-top: 1.5rem;
-  }
-
-  .content {
-    padding-top: 2.5rem;
-  }
-
-  .section {
-    scroll-margin-top: 2.5rem;
-  }
-}
-
-/* Too short to keep the intro pinned: let it scroll with the page instead of cutting it off. */
-@media (min-width: 64rem) and (max-height: 37.5rem) {
-  .intro {
-    position: static;
-    align-self: start; /* don't stretch to the page height, or the icons drift to the bottom */
-    height: auto;
+    margin-top: 5rem;
   }
 }
 
@@ -678,27 +682,20 @@ button {
     --border: #ccc !important;
   }
 
-  .layout {
-    display: block;
-    max-width: none;
-    padding: 0;
-  }
-
-  .intro {
-    position: static;
-    height: auto;
-    padding: 0 0 2rem;
-  }
-
-  .nav,
-  .intro__footer,
+  .topbar,
+  .intro__links,
   .skip-link,
   .footer a {
     display: none;
   }
 
-  .content {
+  .page {
+    max-width: none;
     padding: 0;
+  }
+
+  .intro {
+    padding: 0 0 2rem;
   }
 
   .section + .section {
